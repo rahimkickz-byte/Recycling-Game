@@ -1,0 +1,6 @@
+{
+  "name": "SaveTheEarthIP Recycling World",
+  "description": "An eco-friendly interactive sorting game, real-time plastic bottle recycling simulation, and landfill diversion world.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
